@@ -4,237 +4,523 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>JBL Flip 7 | معرفی و بررسی</title>
-<meta name="description" content="معرفی و بررسی اسپیکر JBL Flip 7">
+
+<title>JBL Flip 7 | Product Showcase</title>
+<meta name="description" content="معرفی، بررسی و مشخصات اسپیکر JBL Flip 7">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<script src="https://kit.fontawesome.com/93e2610dd0.js" crossorigin="anonymous"></script>
 
 <style>
 :root {
-  --bg:#08090c;
-  --card:#12141a;
-  --orange:#ff7a32;
-  --white:#f8f8fa;
-  --muted:#92949f;
+  --bg: #08090c;
+  --card: #12141a;
+  --orange: #ff7a32;
+  --white: #f8f8fa;
+  --muted: #92949f;
+  --border: #ffffff12;
 }
-* {box-sizing:border-box;margin:0;padding:0}
-html {scroll-behavior:smooth}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
 body {
-  background:var(--bg);
-  color:var(--white);
-  font-family:Vazirmatn,sans-serif;
+  background: var(--bg);
+  color: var(--white);
+  font-family: Vazirmatn, sans-serif;
+  overflow-x: hidden;
 }
-a {color:inherit;text-decoration:none}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* HEADER */
+
 header {
-  height:75px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  padding:0 8%;
-  border-bottom:1px solid #ffffff12;
-  position:sticky;
-  top:0;
-  z-index:10;
-  background:#08090ceF;
-  backdrop-filter:blur(15px);
+  height: 76px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #08090ceF;
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border);
 }
+
 .logo {
-  font-size:24px;
-  font-weight:900;
-  direction:ltr;
+  font-size: 26px;
+  font-weight: 900;
+  direction: ltr;
 }
-.logo span {color:var(--orange)}
-nav {display:flex;gap:28px}
-nav a {font-size:13px;color:#bbb;transition:.2s}
-nav a:hover {color:var(--orange)}
+
+.logo span {
+  color: var(--orange);
+}
+
+nav {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  color: #aaa;
+  font-size: 13px;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: var(--orange);
+}
+
+/* HERO */
+
 .hero {
-  min-height:640px;
-  padding:90px 9%;
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  align-items:center;
-  gap:40px;
-  overflow:hidden;
+  min-height: 650px;
+  padding: 80px 9%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 35px;
+  position: relative;
 }
+
 .tag {
-  color:var(--orange);
-  font-size:13px;
-  font-weight:700;
-  letter-spacing:1px;
+  color: var(--orange);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
 }
+
 .hero h1 {
-  font-size:clamp(40px,6vw,76px);
-  line-height:1.35;
-  margin:20px 0;
+  font-size: clamp(42px, 6vw, 76px);
+  line-height: 1.45;
+  margin: 20px 0;
 }
-.hero h1 span {color:var(--orange)}
+
+.hero h1 span {
+  color: var(--orange);
+}
+
 .hero p {
-  color:var(--muted);
-  line-height:2.2;
-  max-width:480px;
-  font-size:15px;
+  color: var(--muted);
+  max-width: 470px;
+  font-size: 15px;
+  line-height: 2.4;
 }
-.actions {display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+
+.actions {
+  display: flex;
+  gap: 13px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
 .btn {
-  padding:13px 25px;
-  border-radius:10px;
-  background:var(--orange);
-  color:#111;
-  font-weight:800;
-  font-size:13px;
-  transition:.3s;
-  display:inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 25px;
+  border-radius: 10px;
+  background: var(--orange);
+  color: #111;
+  font-size: 13px;
+  font-weight: 800;
+  transition: .3s;
 }
-.btn:hover {transform:translateY(-4px);box-shadow:0 8px 30px #ff7a3240}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px #ff7a3240;
+}
+
 .btn.outline {
-  background:transparent;
-  color:white;
-  border:1px solid #ffffff30;
+  background: transparent;
+  border: 1px solid #ffffff30;
+  color: white;
 }
+
+/* SPEAKER IMAGE */
+
 .product {
-  position:relative;
-  display:flex;
-  justify-content:center;
-  align-items:center;
+  min-width: 0;
+  min-height: 470px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
 }
+
 .product::before {
-  content:"";
-  width:370px;height:370px;
-  background:#ff7a321a;
-  filter:blur(80px);
-  position:absolute;
-  border-radius:50%;
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: #ff7a3220;
+  filter: blur(90px);
 }
-.product img {
-  width:100%;
-  max-width:480px;
-  position:relative;
-  filter:drop-shadow(0 25px 40px #000);
-  animation:float 4s ease-in-out infinite;
+
+.speaker-image {
+  width: 100%;
+  max-width: 530px;
+  height: 440px;
+  object-fit: contain;
+  position: relative;
+  z-index: 2;
+  background: transparent;
+  filter: drop-shadow(0 25px 35px #000);
+  animation: float 4s ease-in-out infinite;
 }
+
 @keyframes float {
-  0%,100% {transform:translateY(0)}
-  50% {transform:translateY(-15px)}
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
 }
+
+/* STATS */
+
 .stats {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:15px;
-  padding:0 9% 65px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding: 0 9% 70px;
 }
+
 .stat {
-  background:var(--card);
-  padding:25px;
-  text-align:center;
-  border:1px solid #ffffff0d;
-  border-radius:16px;
+  padding: 26px 15px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  text-align: center;
+  transition: .3s;
 }
+
+.stat:hover {
+  border-color: #ff7a3260;
+  transform: translateY(-5px);
+}
+
 .stat strong {
-  display:block;
-  color:var(--orange);
-  font-size:27px;
-  direction:ltr;
+  display: block;
+  color: var(--orange);
+  font-size: 28px;
+  direction: ltr;
 }
-.stat small {color:var(--muted);font-size:12px}
-section {padding:85px 9%}
-.section-title {text-align:center;margin-bottom:45px}
-.section-title h2 {font-size:32px}
-.section-title p {color:var(--muted);margin-top:12px;font-size:13px}
+
+.stat small {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 85px 9%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title h2 {
+  font-size: 32px;
+}
+
+.section-title p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+/* FEATURES */
+
 .features {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:18px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
 }
+
 .feature {
-  background:var(--card);
-  border:1px solid #ffffff0d;
-  border-radius:18px;
-  padding:30px;
-  transition:.3s;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 30px;
+  transition: .3s;
 }
+
 .feature:hover {
-  transform:translateY(-7px);
-  border-color:#ff7a3260;
+  transform: translateY(-7px);
+  border-color: #ff7a3260;
+  background: #171920;
 }
-.feature .icon {font-size:32px;margin-bottom:20px}
-.feature h3 {font-size:17px;margin-bottom:12px}
-.feature p {font-size:13px;color:var(--muted);line-height:2}
+
+.feature .icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 14px;
+  background: #ff7a3215;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--orange);
+  font-size: 25px;
+  margin-bottom: 22px;
+  transition: .3s;
+}
+
+.feature:hover .icon {
+  background: var(--orange);
+  color: #111;
+  transform: scale(1.08);
+}
+
+.feature h3 {
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.feature p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 2.2;
+}
+
+/* DESIGN SECTION */
+
 .showcase {
-  background:linear-gradient(120deg,#19130f,#111217);
-  border-radius:25px;
-  padding:55px;
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  align-items:center;
-  gap:30px;
+  background: linear-gradient(120deg, #19130f, #111217);
+  border: 1px solid #ffffff0d;
+  border-radius: 25px;
+  padding: 45px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 30px;
 }
-.showcase img {width:100%;max-width:400px;display:block;margin:auto}
-.showcase h2 {font-size:32px;margin-bottom:20px}
-.showcase p {color:var(--muted);line-height:2.3;font-size:14px}
+
+.showcase h2 {
+  font-size: 32px;
+  margin: 18px 0;
+}
+
+.showcase p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 2.4;
+}
+
+.showcase .speaker-image {
+  height: 350px;
+  max-width: 430px;
+}
+
+/* SPECS */
+
 .specs {
-  max-width:750px;
-  margin:auto;
-  background:var(--card);
-  border-radius:18px;
-  padding:10px 25px;
+  max-width: 750px;
+  margin: auto;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 10px 25px;
 }
+
 .spec {
-  display:flex;
-  justify-content:space-between;
-  gap:15px;
-  padding:19px 5px;
-  border-bottom:1px solid #ffffff12;
-  font-size:14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 20px 5px;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
 }
-.spec:last-child {border:0}
-.spec span:first-child {color:var(--muted)}
+
+.spec:last-child {
+  border: 0;
+}
+
+.spec span {
+  color: var(--muted);
+}
+
+.spec b {
+  text-align: left;
+}
+
 .notice {
-  color:#aaa;
-  text-align:center;
-  font-size:12px;
-  margin-top:22px;
+  color: var(--muted);
+  font-size: 11px;
+  text-align: center;
+  margin-top: 22px;
 }
+
+/* FOOTER */
+
 footer {
-  padding:35px 8%;
-  border-top:1px solid #ffffff12;
-  display:flex;
-  justify-content:space-between;
-  flex-wrap:wrap;
-  gap:15px;
-  color:var(--muted);
-  font-size:12px;
+  padding: 35px 8%;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  color: var(--muted);
+  font-size: 12px;
 }
-footer b {color:var(--orange)}
-@media(max-width:800px) {
-  header {padding:0 5%}
-  nav {gap:12px}
-  nav a {font-size:11px}
-  .hero {grid-template-columns:1fr;text-align:center;padding:65px 7%}
-  .hero p {margin:auto}
-  .actions {justify-content:center}
-  .product img {max-width:350px}
-  .stats {padding:0 5% 45px}
-  .stat {padding:18px 8px}
-  .stat strong {font-size:21px}
-  .features {grid-template-columns:1fr 1fr}
-  .showcase {grid-template-columns:1fr;padding:30px}
+
+footer b {
+  color: var(--orange);
 }
-@media(max-width:480px) {
-  nav {gap:9px}
-  nav a {font-size:10px}
-  .logo {font-size:20px}
-  .features {grid-template-columns:1fr}
-  .stats {gap:8px}
-  .stat small {font-size:10px}
-  .section-title h2 {font-size:26px}
-  .spec {font-size:12px}
+
+/* RESPONSIVE */
+
+@media(max-width: 800px) {
+
+  header {
+    padding: 0 5%;
+  }
+
+  nav {
+    gap: 13px;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 65px 7%;
+  }
+
+  .hero p {
+    margin: auto;
+  }
+
+  .actions {
+    justify-content: center;
+  }
+
+  .product {
+    min-height: 350px;
+  }
+
+  .speaker-image {
+    max-width: 430px;
+    height: 350px;
+  }
+
+  .stats {
+    padding: 0 5% 45px;
+    gap: 9px;
+  }
+
+  .stat {
+    padding: 20px 8px;
+  }
+
+  .stat strong {
+    font-size: 21px;
+  }
+
+  .stat small {
+    font-size: 10px;
+  }
+
+  .features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .showcase {
+    grid-template-columns: 1fr;
+    padding: 30px;
+    text-align: center;
+  }
+
+  .showcase .speaker-image {
+    height: 290px;
+  }
 }
+
+@media(max-width: 480px) {
+
+  header {
+    height: 65px;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  nav {
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 10px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title h2 {
+    font-size: 26px;
+  }
+
+  .specs {
+    padding: 10px 15px;
+  }
+
+  .spec {
+    font-size: 12px;
+  }
+
+  footer {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
 </style>
 </head>
 
 <body>
 
 <header>
-  <a class="logo" href="#">JBL<span>.</span></a>
+  <a href="#" class="logo">JBL<span>.</span></a>
+
   <nav>
     <a href="#features">قابلیت‌ها</a>
     <a href="#design">طراحی</a>
@@ -243,124 +529,250 @@ footer b {color:var(--orange)}
 </header>
 
 <main>
-  <div class="hero">
-    <div>
-      <div class="tag">PORTABLE AUDIO · 2025</div>
-      <h1>صدایی بزرگ،<br><span>در ابعادی کوچک.</span></h1>
-      <p>
-        با JBL Flip 7 آشنا شوید؛ اسپیکری قابل حمل با طراحی جذاب،
-        صدای قدرتمند و امکاناتی که تجربه موسیقی را متفاوت می‌کنند.
-      </p>
-      <div class="actions">
-        <a href="#features" class="btn">کشف قابلیت‌ها</a>
-        <a href="#specs" class="btn outline">مشخصات فنی</a>
+
+<!-- HERO -->
+
+<div class="hero">
+
+  <div>
+    <div class="tag">PORTABLE AUDIO · 2025</div>
+
+    <h1>
+      صدایی بزرگ،
+      <br>
+      <span>در ابعادی کوچک.</span>
+    </h1>
+
+    <p>
+      با JBL Flip 7 آشنا شوید؛ اسپیکری قابل حمل
+      با طراحی جذاب، صدای قدرتمند و امکاناتی
+      که تجربه موسیقی را متفاوت می‌کنند.
+    </p>
+
+    <div class="actions">
+      <a href="#features" class="btn">
+        <i class="fa-solid fa-arrow-down"></i>
+        کشف قابلیت‌ها
+      </a>
+
+      <a href="#specs" class="btn outline">
+        <i class="fa-solid fa-list"></i>
+        مشخصات فنی
+      </a>
+    </div>
+  </div>
+
+  <div class="product">
+    <img
+      src="speaker.png"
+      alt="JBL Flip 7 Black"
+      class="speaker-image"
+      fetchpriority="high"
+    >
+  </div>
+
+</div>
+
+<!-- STATS -->
+
+<div class="stats">
+
+  <div class="stat">
+    <strong>IP68</strong>
+    <small>مقاومت در برابر آب و گردوغبار</small>
+  </div>
+
+  <div class="stat">
+    <strong>14+2</strong>
+    <small>ساعت پخش با Playtime Boost</small>
+  </div>
+
+  <div class="stat">
+    <strong>Auracast</strong>
+    <small>اتصال چند اسپیکر سازگار</small>
+  </div>
+
+</div>
+
+<!-- FEATURES -->
+
+<section id="features">
+
+  <div class="section-title">
+    <h2>ویژگی‌های جذاب</h2>
+    <p>چرا JBL Flip 7 ارزش توجه دارد؟</p>
+  </div>
+
+  <div class="features">
+
+    <article class="feature">
+      <div class="icon">
+        <i class="fa-solid fa-volume-high"></i>
       </div>
+      <h3>صدای قدرتمند</h3>
+      <p>
+        تجربه صدایی پویا با درایورهای بهینه‌شده
+        و فناوری JBL Pro Sound.
+      </p>
+    </article>
+
+    <article class="feature">
+      <div class="icon">
+        <i class="fa-solid fa-droplet"></i>
+      </div>
+      <h3>مقاومت IP68</h3>
+      <p>
+        طراحی مقاوم در برابر آب و گردوغبار
+        برای استفاده در شرایط مختلف.
+      </p>
+    </article>
+
+    <article class="feature">
+      <div class="icon">
+        <i class="fa-solid fa-battery-full"></i>
+      </div>
+      <h3>باتری بادوام</h3>
+      <p>
+        تا ۱۴ ساعت پخش موسیقی و امکان افزایش
+        زمان با قابلیت Playtime Boost.
+      </p>
+    </article>
+
+    <article class="feature">
+      <div class="icon">
+        <i class="fa-solid fa-tower-broadcast"></i>
+      </div>
+      <h3>Auracast</h3>
+      <p>
+        اتصال به اسپیکرهای سازگار برای تجربه
+        شنیداری گسترده‌تر.
+      </p>
+    </article>
+
+    <article class="feature">
+      <div class="icon">
+        <i class="fa-brands fa-bluetooth-b"></i>
+      </div>
+      <h3>اتصال بلوتوث</h3>
+      <p>
+        اتصال بی‌سیم به دستگاه‌های سازگار
+        برای پخش موسیقی.
+      </p>
+    </article>
+
+    <article class="feature">
+      <div class="icon">
+        <i class="fa-solid fa-briefcase"></i>
+      </div>
+      <h3>طراحی قابل حمل</h3>
+      <p>
+        طراحی جمع‌وجور برای همراه داشتن اسپیکر
+        در سفر و ماجراجویی‌ها.
+      </p>
+    </article>
+
+  </div>
+
+</section>
+
+<!-- DESIGN -->
+
+<section id="design">
+
+  <div class="showcase">
+
+    <div>
+      <div class="tag">DESIGNED FOR ADVENTURE</div>
+
+      <h2>همراه همیشگی موسیقی</h2>
+
+      <p>
+        JBL Flip 7 برای کسانی ساخته شده که دوست دارند
+        موسیقی را در خانه، سفر و فضای باز همراه خود
+        داشته باشند. طراحی کاربردی و بدنه مقاوم،
+        آن را به یک همراه جذاب تبدیل می‌کند.
+      </p>
     </div>
 
     <div class="product">
-      <img src="https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7d8c3a3a/JBL_FLIP_7_HERO_BLACK_001.png"
-      alt="JBL Flip 7">
+      <img
+        src="speaker.png"
+        alt="JBL Flip 7"
+        class="speaker-image"
+        loading="lazy"
+      >
     </div>
+
   </div>
 
-  <div class="stats">
-    <div class="stat">
-      <strong>IP68</strong>
-      <small>مقاومت در برابر آب و گردوغبار</small>
-    </div>
-    <div class="stat">
-      <strong>14+2</strong>
-      <small>ساعت پخش با Playtime Boost</small>
-    </div>
-    <div class="stat">
-      <strong>Auracast</strong>
-      <small>اتصال چند اسپیکر سازگار</small>
-    </div>
+</section>
+
+<!-- SPECS -->
+
+<section id="specs">
+
+  <div class="section-title">
+    <h2>مشخصات فنی</h2>
+    <p>نگاهی دقیق‌تر به امکانات محصول</p>
   </div>
 
-  <section id="features">
-    <div class="section-title">
-      <h2>ویژگی‌های جذاب</h2>
-      <p>چرا JBL Flip 7 ارزش توجه دارد؟</p>
+  <div class="specs">
+
+    <div class="spec">
+      <span>نام محصول</span>
+      <b>JBL Flip 7</b>
     </div>
 
-    <div class="features">
-      <article class="feature">
-        <div class="icon">🔊</div>
-        <h3>صدای قدرتمند</h3>
-        <p>تجربه صدایی پویا با درایورهای بهینه‌شده و فناوری JBL Pro Sound.</p>
-      </article>
-
-      <article class="feature">
-        <div class="icon">💧</div>
-        <h3>مقاومت IP68</h3>
-        <p>طراحی مقاوم در برابر آب و گردوغبار برای استفاده در شرایط مختلف.</p>
-      </article>
-
-      <article class="feature">
-        <div class="icon">🔋</div>
-        <h3>باتری بادوام</h3>
-        <p>تا ۱۴ ساعت پخش موسیقی و امکان افزایش زمان با قابلیت Playtime Boost.</p>
-      </article>
-
-      <article class="feature">
-        <div class="icon">📡</div>
-        <h3>Auracast</h3>
-        <p>اتصال به اسپیکرهای سازگار برای تجربه شنیداری گسترده‌تر.</p>
-      </article>
-
-      <article class="feature">
-        <div class="icon">📱</div>
-        <h3>اتصال بلوتوث</h3>
-        <p>اتصال بی‌سیم به دستگاه‌های سازگار برای پخش موسیقی.</p>
-      </article>
-
-      <article class="feature">
-        <div class="icon">🎒</div>
-        <h3>طراحی قابل حمل</h3>
-        <p>طراحی جمع‌وجور برای همراه داشتن اسپیکر در ماجراجویی‌ها.</p>
-      </article>
-    </div>
-  </section>
-
-  <section id="design">
-    <div class="showcase">
-      <div>
-        <div class="tag">DESIGNED FOR ADVENTURE</div>
-        <h2>همراه همیشگی موسیقی</h2>
-        <p>
-          JBL Flip 7 برای کسانی ساخته شده که دوست دارند موسیقی
-          را در خانه، سفر و فضای باز همراه خود داشته باشند.
-          طراحی کاربردی و بدنه مقاوم، آن را به یک همراه جذاب تبدیل می‌کند.
-        </p>
-      </div>
-      <img src="https://www.jbl.com/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7d8c3a3a/JBL_FLIP_7_HERO_BLACK_001.png"
-      alt="نمای اسپیکر JBL Flip 7">
-    </div>
-  </section>
-
-  <section id="specs">
-    <div class="section-title">
-      <h2>مشخصات فنی</h2>
-      <p>نگاهی دقیق‌تر به امکانات محصول</p>
+    <div class="spec">
+      <span>نوع اتصال</span>
+      <b>Bluetooth 5.4</b>
     </div>
 
-    <div class="specs">
-      <div class="spec"><span>نام محصول</span><b>JBL Flip 7</b></div>
-      <div class="spec"><span>نوع اتصال</span><b>Bluetooth 5.4</b></div>
-      <div class="spec"><span>مقاومت</span><b>IP68</b></div>
-      <div class="spec"><span>فناوری صدا</span><b>JBL Pro Sound</b></div>
-      <div class="spec"><span>اتصال چندگانه</span><b>Auracast</b></div>
-      <div class="spec"><span>زمان پخش</span><b>تا ۱۴ ساعت + ۲ ساعت Boost</b></div>
-      <div class="spec"><span>نوع باتری</span><b>باتری قابل شارژ داخلی</b></div>
+    <div class="spec">
+      <span>مقاومت</span>
+      <b>IP68</b>
     </div>
-    <p class="notice">مشخصات و زمان پخش ممکن است با شرایط استفاده متفاوت باشند.</p>
-  </section>
+
+    <div class="spec">
+      <span>فناوری صدا</span>
+      <b>JBL Pro Sound</b>
+    </div>
+
+    <div class="spec">
+      <span>اتصال چندگانه</span>
+      <b>Auracast</b>
+    </div>
+
+    <div class="spec">
+      <span>زمان پخش</span>
+      <b>تا ۱۴ ساعت + ۲ ساعت Boost</b>
+    </div>
+
+    <div class="spec">
+      <span>نوع باتری</span>
+      <b>باتری قابل شارژ داخلی</b>
+    </div>
+
+  </div>
+
+  <p class="notice">
+    مشخصات و زمان پخش ممکن است با شرایط استفاده متفاوت باشند.
+  </p>
+
+</section>
+
 </main>
 
 <footer>
-  <div>طراحی و توسعه با <b>❤️</b> توسط پارسا</div>
-  <div>JBL Flip 7 Product Showcase · 2026</div>
+
+  <div>
+    طراحی و توسعه با <b>♥</b> توسط پارسا
+  </div>
+
+  <div>
+    JBL Flip 7 Product Showcase · 2026
+  </div>
+
 </footer>
 
 </body>
